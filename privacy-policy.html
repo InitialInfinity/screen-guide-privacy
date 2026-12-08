@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Guide Privacy Policy</title>
+<meta name="claude:search" content="The privacy policy for the Screen Guide browser extension, a screenshot and screen recorder with microphone and webcam bubble. It explains what the extension accesses, that recordings stay on the user's own computer, and how to delete them. A plain, formal one-page policy set in black on white.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal and plain, a legal notice people actually read.
+   IDEA: a well-set printed memo; the one-line promise comes first.
+   PICTURE: the summary box and the access table carry the page.
+   COLOUR and TYPE: black on white, one indigo accent from the extension's icon; Inter.
+   LAYOUT: single 720px column, headings that state their point, a table that stacks on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111318);--ink:light-dark(#14161c,#e9ebf1);--muted:light-dark(#5b6070,#a2a8b8);--rule:light-dark(#e2e4ea,#2a2e38);--accent:light-dark(#4a4ac4,#9a9af7);--soft:light-dark(#f1f1fd,#1c1d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(32px,6vw,72px) max(5vw,16px) 72px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--muted);margin-bottom:28px}
+.brand svg{width:28px;height:28px;flex:none}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.05;margin:0 0 10px;text-wrap:balance;font-weight:700}
+.date{color:var(--muted);margin:0 0 32px}
+.summary{background:var(--soft);border-radius:12px;padding:20px 22px;margin:0 0 40px;font-size:17px}
+.summary strong{color:var(--accent)}
+h2{font-size:20px;line-height:1.3;margin:40px 0 10px}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0 8px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600;color:var(--muted);font-size:14px}
+td:first-child{font-weight:600;white-space:nowrap}
+code{font:14px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c7cf0"/><stop offset="1" stop-color="#4a4ac4"/></linearGradient></defs><rect width="28" height="28" rx="6" fill="url(#g)"/><circle cx="14" cy="14" r="7.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="14" cy="14" r="3.4" fill="#fff"/></svg>
+    Screen Guide
+  </div>
+
+  <h1>Privacy policy</h1>
+  <p class="date">Effective December 8, 2026</p>
+
+  <p class="summary"><strong>Everything stays on your computer.</strong> Screen Guide does not collect, upload, sell or share your screenshots, recordings, voice, camera video or any other personal data. There are no accounts, analytics, ads or tracking.</p>
+
+  <h2>What the extension accesses, and only when you ask</h2>
+  <table class="stack">
+    <thead><tr><th>What</th><th>When</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Visible tab</td><td>When you click “Capture screenshot”</td><td>To take the screenshot</td></tr>
+      <tr><td>Tab title</td><td>When you take a screenshot</td><td>To give the screenshot a default name</td></tr>
+      <tr><td>Screen, window or tab</td><td>When you click “Start recording” and choose what to share in the browser’s own picker</td><td>To record the video</td></tr>
+      <tr><td>Microphone</td><td>During a recording, while the Microphone switch is on</td><td>To record your voice</td></tr>
+      <tr><td>Camera</td><td>While the Camera bubble switch is on</td><td>To show your webcam bubble and include it in recordings</td></tr>
+    </tbody>
+  </table>
+  <p>Your browser asks for your permission before the extension can use the microphone or camera, and shows an indicator while they are in use. You can turn them off at any time.</p>
+
+  <h2>Where your data is stored</h2>
+  <p>Screenshots and recordings are saved in your browser’s local storage (IndexedDB) on your own device. They are never sent to us or to anyone else. We have no servers that receive your data.</p>
+
+  <h2>Your data leaves your device only when you choose</h2>
+  <ul>
+    <li><strong>Download</strong> saves a file to your computer’s Downloads folder.</li>
+    <li><strong>Share</strong> hands the file to the app you pick in your system’s share window, such as Mail or Teams. That app’s own privacy policy then applies.</li>
+    <li><strong>Copy image</strong> puts a screenshot on your clipboard so you can paste it.</li>
+  </ul>
+
+  <h2>Permissions the extension requests</h2>
+  <ul>
+    <li><code>activeTab</code>: to capture a screenshot of the tab you are viewing, only after you click the extension.</li>
+    <li><code>downloads</code>: to save your screenshots and recordings when you click Download.</li>
+    <li><code>unlimitedStorage</code>: so long recordings fit in your local library.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>Open a screenshot or recording in the library and click Delete. Removing the extension from your browser deletes the whole library from your device.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If a future version adds features that send data off your device, such as online share links, we will update this policy and its effective date before that version is released.</p>
+
+  <footer>Questions about this policy? Use the support contact on the Screen Guide store listing.</footer>
+</main>
+</body>
+</html>
