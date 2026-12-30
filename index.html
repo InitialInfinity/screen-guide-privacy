@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Screen Guide Privacy Policy</title>
-<meta name="claude:search" content="The privacy policy for the Screen Guide browser extension, a screenshot and screen recorder with microphone and webcam bubble. It explains what the extension accesses, that recordings stay on the user's own computer, and how to delete them. A plain, formal one-page policy set in black on white.">
+<meta name="claude:search" content="The privacy policy for the Screen Guide browser extension, a screenshot and screen recorder with microphone and webcam bubble. It explains what the extension accesses, what is stored on the user's computer and in private cloud storage, and how to delete it. A plain, formal one-page policy set in black on white.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -47,9 +47,9 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:v
   </div>
 
   <h1>Privacy policy</h1>
-  <p class="date">Effective December 8, 2026</p>
+  <p class="date">Effective December 30, 2026</p>
 
-  <p class="summary"><strong>Everything stays on your computer.</strong> Screen Guide does not collect, upload, sell or share your screenshots, recordings, voice, camera video or any other personal data. There are no accounts, analytics, ads or tracking.</p>
+  <p class="summary"><strong>Screenshots stay on your computer. Screen recordings are kept on your computer and also copied to Screen Guide’s private cloud storage</strong> as a backup. Screen Guide does not sell or share your screenshots, recordings, voice, camera video or any other personal data. You can also choose to send a recording to your company’s Infinity Support Agent, or to have your steps’ words translated by Cloudflare or spoken by Cloudflare’s or Google’s voice service. There are no analytics, ads or tracking.</p>
 
   <h2>What the extension accesses, and only when you ask</h2>
   <table class="stack">
@@ -58,20 +58,27 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:v
       <tr><td>Visible tab</td><td>When you click “Capture screenshot”</td><td>To take the screenshot</td></tr>
       <tr><td>Tab title</td><td>When you take a screenshot</td><td>To give the screenshot a default name</td></tr>
       <tr><td>Screen, window or tab</td><td>When you click “Start recording” and choose what to share in the browser’s own picker</td><td>To record the video</td></tr>
-      <tr><td>Microphone</td><td>During a recording, while the Microphone switch is on</td><td>To record your voice</td></tr>
-      <tr><td>Camera</td><td>While the Camera bubble switch is on</td><td>To show your webcam bubble and include it in recordings</td></tr>
+      <tr><td>Microphone</td><td>During a recording, while the Microphone switch is on, and while you record your voice for a step in the editor</td><td>To record your voice</td></tr>
+      <tr><td>Camera</td><td>While you choose “Screen + camera” or “Camera only”</td><td>To show your webcam bubble, or record your camera, in recordings</td></tr>
+      <tr><td>The web page you choose to capture, and tabs opened from it</td><td>While a How-to tutorial or Interactive demo capture you started is running</td><td>To take a screenshot at each click, and to name each step from the label of the button or link you clicked. Text you type is never read.</td></tr>
+      <tr><td>Where and when you click in web pages</td><td>While a recording you started is running, if you allowed access to your pages</td><td>To give the video steps you can edit: the time of each click and the label of what you clicked. No screenshots are taken and text you type is never read. These steps stay on your device unless you send the recording to Support Agent.</td></tr>
     </tbody>
   </table>
   <p>Your browser asks for your permission before the extension can use the microphone or camera, and shows an indicator while they are in use. You can turn them off at any time.</p>
 
   <h2>Where your data is stored</h2>
-  <p>Screenshots and recordings are saved in your browser’s local storage (IndexedDB) on your own device. They are never sent to us or to anyone else. We have no servers that receive your data.</p>
+  <p>Screenshots and recordings are saved in your browser’s local storage (IndexedDB) on your own device. Screenshots are never sent to us or to anyone else.</p>
+  <p>Each screen recording, including any voice and camera bubble in it, is also uploaded to Screen Guide’s private storage bucket on Cloudflare R2 after you click “Stop & save”. Only the video file is uploaded, under a random ID; its name is not. If you are offline, the upload is retried later. Recordings made with version 1.0.0 are not uploaded. Recordings in the bucket are not public, and we do not view, analyze or share them. Cloudflare stores them as our service provider.</p>
 
-  <h2>Your data leaves your device only when you choose</h2>
+  <h2>When your data leaves your device</h2>
   <ul>
     <li><strong>Download</strong> saves a file to your computer’s Downloads folder.</li>
     <li><strong>Share</strong> hands the file to the app you pick in your system’s share window, such as Mail or Teams. That app’s own privacy policy then applies.</li>
     <li><strong>Copy image</strong> puts a screenshot on your clipboard so you can paste it.</li>
+    <li><strong>Send to Support Agent</strong> sends that recording, its name and its steps to your company’s Infinity Support Agent workspace, using the account you are signed in to there. Everyone in that workspace can watch it. Deleting the recording in Screen Guide does not delete it there.</li>
+    <li><strong>Recordings</strong> are copied to Screen Guide’s private cloud storage, as described above. Tutorials and interactive demos, with their screenshots, stay on your device.</li>
+    <li><strong>Voice over</strong> sends the words you typed for it, and nothing else, to Cloudflare, which turns them into speech for the English voices. For the voices that speak other languages, Cloudflare passes the words to Google’s Gemini voice service. This happens only when you click a “Create voice” button. The finished voice is kept on your device.</li>
+    <li><strong>Languages</strong> sends the words of your steps and the text you wrote on their pictures, and nothing else, to Cloudflare to be translated. This happens only when you choose another language in the editor or click “Translate new words”. The translation is kept on your device.</li>
   </ul>
 
   <h2>Permissions the extension requests</h2>
@@ -79,10 +86,12 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:v
     <li><code>activeTab</code>: to capture a screenshot of the tab you are viewing, only after you click the extension.</li>
     <li><code>downloads</code>: to save your screenshots and recordings when you click Download.</li>
     <li><code>unlimitedStorage</code>: so long recordings fit in your local library.</li>
+    <li><code>scripting</code> and access to your pages: asked for only when you first start a How-to tutorial or Interactive demo, allow it before a recording, or click Send to Support Agent. Used only while a capture or recording you started is running, and to send a recording with your Support Agent sign-in.</li>
+    <li><code>storage</code>: remembers a running capture (which tabs, how many steps, clicks noted during a recording) until you stop it or close the browser.</li>
   </ul>
 
   <h2>Deleting your data</h2>
-  <p>Open a screenshot or recording in the library and click Delete. Removing the extension from your browser deletes the whole library from your device.</p>
+  <p>Open a screenshot or recording in the library and click Delete. Deleting a recording also deletes its copy in the cloud storage. A recording you sent to Support Agent is deleted there, in its video library. Removing the extension from your browser deletes the library from your device but not the cloud copies, so delete your recordings in the library first if you want those gone too.</p>
 
   <h2>Changes to this policy</h2>
   <p>If a future version adds features that send data off your device, such as online share links, we will update this policy and its effective date before that version is released.</p>
