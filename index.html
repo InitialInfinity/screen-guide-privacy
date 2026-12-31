@@ -49,7 +49,7 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:v
   <h1>Privacy policy</h1>
   <p class="date">Effective December 31, 2026</p>
 
-  <p class="summary"><strong>Screenshots stay on your computer. Screen recordings are kept on your computer and also copied to Screen Guide’s private cloud storage</strong> as a backup. Screen Guide does not sell or share your screenshots, recordings, voice, camera video or any other personal data. You can also choose to send a recording to your company’s Infinity Support Agent, or to have your steps’ words translated by Cloudflare or spoken by Cloudflare’s, Plivo’s or Google’s voice service. There are no analytics, ads or tracking.</p>
+  <p class="summary"><strong>Screenshots stay on your computer. Screen recordings are kept on your computer and also copied to Screen Guide’s private cloud storage</strong> as a backup, except those you record for Support Agent. Screen Guide does not sell or share your screenshots, recordings, voice, camera video or any other personal data. You can also choose to send a recording to your company’s Infinity Support Agent, or to have your steps’ words translated by Cloudflare or spoken by Cloudflare’s, Plivo’s or Google’s voice service. There are no analytics, ads or tracking.</p>
 
   <h2>What the extension accesses, and only when you ask</h2>
   <table class="stack">
@@ -60,23 +60,26 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:v
       <tr><td>Screen, window or tab</td><td>When you click “Start recording” and choose what to share in the browser’s own picker</td><td>To record the video</td></tr>
       <tr><td>Microphone</td><td>During a recording, while the Microphone switch is on, and while you record your voice for a step in the editor</td><td>To record your voice</td></tr>
       <tr><td>Camera</td><td>While you choose “Screen + camera” or “Camera only”</td><td>To show your webcam bubble, or record your camera, in recordings</td></tr>
-      <tr><td>The web page you choose to capture, and tabs opened from it</td><td>While a How-to tutorial or Interactive demo capture you started is running</td><td>To take a screenshot at each click, and to name each step from the label of the button or link you clicked. Text you type is never read.</td></tr>
-      <tr><td>Where and when you click in web pages</td><td>While a recording you started is running, if you allowed access to your pages</td><td>To give the video steps you can edit: the time of each click and the label of what you clicked. No screenshots are taken and text you type is never read. These steps stay on your device unless you send the recording to Support Agent.</td></tr>
+      <tr><td>The web page you choose to capture, and tabs opened from it</td><td>While a How-to tutorial or Interactive demo capture you started is running</td><td>To take a screenshot at each click, and to name each step from the label of the button or link you clicked. Text you type is never saved or sent.</td></tr>
+      <tr><td>Where and when you click in web pages</td><td>While a recording you started is running, if you allowed access to your pages</td><td>To give the video steps you can edit: the time of each click and the label of what you clicked. No screenshots are taken and text you type is never saved or sent. These steps stay on your device unless you send the recording to Support Agent.</td></tr>
+      <tr><td>Text on web pages, including what is typed in fields</td><td>While a capture or recording you started is running, if “Hide private data automatically” is on</td><td>To find and blur emails, phone numbers, passwords, PAN, Aadhaar, card and account numbers before they are recorded. This check happens only on your computer: what it finds is never saved, logged or sent.</td></tr>
+      <tr><td>A request from your company’s Infinity Support Agent website</td><td>When you click “Record a video” there</td><td>To open Screen Guide with the product, language and title you chose. The website can also ask which version of Screen Guide you have. Recording starts only when you click “Start recording”.</td></tr>
     </tbody>
   </table>
+  <p>Automatic hiding can miss something. It can’t see text in images, PDFs or other programs, so check a recording before you share it.</p>
   <p>Your browser asks for your permission before the extension can use the microphone or camera, and shows an indicator while they are in use. You can turn them off at any time.</p>
 
   <h2>Where your data is stored</h2>
   <p>Screenshots and recordings are saved in your browser’s local storage (IndexedDB) on your own device. Screenshots are never sent to us or to anyone else.</p>
-  <p>Each screen recording, including any voice and camera bubble in it, is also uploaded to Screen Guide’s private storage bucket on Cloudflare R2 after you click “Stop & save”. Only the video file is uploaded, under a random ID; its name is not. If you are offline, the upload is retried later. Recordings made with version 1.0.0 are not uploaded. Recordings in the bucket are not public, and we do not view, analyze or share them. Cloudflare stores them as our service provider.</p>
+  <p>Each screen recording, including any voice and camera bubble in it, is also uploaded to Screen Guide’s private storage bucket on Cloudflare R2 after you click “Stop & save”. Only the video file is uploaded, under a random ID; its name is not. If you are offline, the upload is retried later. Recordings made with version 1.0.0, and recordings you start from Support Agent, are not uploaded to this bucket. Recordings in the bucket are not public, and we do not view, analyze or share them. Cloudflare stores them as our service provider.</p>
 
   <h2>When your data leaves your device</h2>
   <ul>
     <li><strong>Download</strong> saves a file to your computer’s Downloads folder.</li>
     <li><strong>Share</strong> hands the file to the app you pick in your system’s share window, such as Mail or Teams. That app’s own privacy policy then applies.</li>
     <li><strong>Copy image</strong> puts a screenshot on your clipboard so you can paste it.</li>
-    <li><strong>Send to Support Agent</strong> sends that recording, its name and its steps to your company’s Infinity Support Agent workspace, using the account you are signed in to there. Everyone in that workspace can watch it. Deleting the recording in Screen Guide does not delete it there.</li>
-    <li><strong>Recordings</strong> are copied to Screen Guide’s private cloud storage, as described above. Tutorials and interactive demos, with their screenshots, stay on your device.</li>
+    <li><strong>Send to Support Agent</strong> or <strong>Save to Support Agent</strong> sends that recording, its name and its steps to your company’s Infinity Support Agent workspace, using the account you are signed in to there. Everyone in that workspace can watch it. Deleting the recording in Screen Guide does not delete it there.</li>
+    <li><strong>Recordings</strong> are copied to Screen Guide’s private cloud storage, as described above, unless you started them from Support Agent. Tutorials and interactive demos, with their screenshots, stay on your device.</li>
     <li><strong>Voice over</strong> sends the words you typed for it, and nothing else, to Cloudflare, which turns them into speech for the American and British English voices. For the Indian English voices and the voices made for one Indian language, Cloudflare passes the words to Plivo’s voice service. For the voices that speak every language, it passes them to Google’s Gemini voice service. This happens only when you click a “Create voice” button. The finished voice is kept on your device.</li>
     <li><strong>Languages</strong> sends the words of your steps and the text you wrote on their pictures, and nothing else, to Cloudflare to be translated. This happens only when you choose another language in the editor or click “Translate new words”. The translation is kept on your device.</li>
   </ul>
@@ -86,8 +89,8 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:v
     <li><code>activeTab</code>: to capture a screenshot of the tab you are viewing, only after you click the extension.</li>
     <li><code>downloads</code>: to save your screenshots and recordings when you click Download.</li>
     <li><code>unlimitedStorage</code>: so long recordings fit in your local library.</li>
-    <li><code>scripting</code> and access to your pages: asked for only when you first start a How-to tutorial or Interactive demo, allow it before a recording, or click Send to Support Agent. Used only while a capture or recording you started is running, and to send a recording with your Support Agent sign-in.</li>
-    <li><code>storage</code>: remembers a running capture (which tabs, how many steps, clicks noted during a recording) until you stop it or close the browser.</li>
+    <li><code>scripting</code> and access to your pages: asked for only when you first start a How-to tutorial or Interactive demo, allow it before a recording, or click Send or Save to Support Agent. Used only while a capture or recording you started is running, and to send a recording with your Support Agent sign-in.</li>
+    <li><code>storage</code>: remembers a running capture (which tabs, how many steps, clicks noted during a recording) until you stop it or close the browser, and whether “Hide private data automatically” is on.</li>
   </ul>
 
   <h2>Deleting your data</h2>
